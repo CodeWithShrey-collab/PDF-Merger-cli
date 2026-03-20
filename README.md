@@ -85,7 +85,7 @@ Output:
 
 ## 👨‍💻 Author
 
-* Your Name
+* Shreyank Nipane
 
 ---
 
